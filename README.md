@@ -152,6 +152,16 @@ Example of the developer console with GPU rendering, running the Windows-native 
 
 - Note: If you wish to check your FPS using the `displayfps` command, make sure to fully log in. The lobby limits your FPS to 60. You might also need to change your "Foreground FPS" and "Background FPS" in the in-game graphics settings menu.
 
+## Beta servers
+
+To connect to a beta server, assuming one is currently active, open the helper script in a text editor, and replace `BETA=false` with `BETA=true`.
+
+This variable toggles between the two assumed config URIs for normal- and beta servers.
+
+The beta config URI can typically be found in newsposts regarding betas, as these newsposts tend to include links to configure the Jagex Launcher to use the necessary config URI.
+
+Note: To connect to the normal servers, simply revert the change back so it once again says `BETA=false`.
+
 ## Troubleshooting
 
 ### Very poor performance (low FPS)
