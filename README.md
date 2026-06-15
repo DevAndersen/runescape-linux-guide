@@ -4,11 +4,11 @@ This is a guide for playing RuneScape (aka. "RuneScape 3") on Linux, specificall
 
 ## Introduction
 
-Playing RuneScape on Linux can be tricky, in large part because Jagex does not provide adequate support or maintenance for playing the game on Linux. The lackluster support has resulted in an increasing number of problems as the Linux eco system has evolved over time, particularly with the transition from x11 to Wayland. Several of these problems are specific to the combination of an NVIDIA GPU and a Wayland desktop.
+Playing RuneScape on Linux can be tricky, in large part because Jagex does not provide adequate support or maintenance for playing the game on Linux. The lackluster support has resulted in an increasing number of problems as the Linux ecosystem has evolved over time, particularly with the transition from x11 to Wayland. Several of these problems are specific to the combination of an NVIDIA GPU and a Wayland desktop.
 
 The Jagex Launcher is not supported at Linux, which necessitates using a third-party alternative for authentication and character switching. For this, the [Bolt launcher](https://flathub.org/en/apps/com.adamcake.Bolt) can be used, it is free and open-source.
 
-Bolt works very well, however it uses the Linux-native game client which defaults to CPU rendering on NVIDIA+Wayland systems, resulting in very poor performance. Attempts have been made to force the Linux-native game client to detect NVIDIA GPUs on Wayland, however this led other problems including a memory leak which will eventually cause the computer to run out of memory.
+Bolt works very well, however it uses the Linux-native game client which defaults to CPU rendering on NVIDIA+Wayland systems, resulting in very poor performance. Attempts have been made to force the Linux-native game client to detect NVIDIA GPUs on Wayland, however this led to other problems including a memory leak which will eventually cause the computer to run out of memory.
 
 A common solution is to play [RuneScape on Steam](https://store.steampowered.com/app/1343400/RuneScape/), using [Proton](https://en.wikipedia.org/wiki/Proton_(software)) to run the game. This solution works, but not everyone wishes to connect their Jagex account to a Steam account, and playing on multiple characters at the same time isn't trivial when playing through Steam. For these reasons, this guide will not make use of Steam.
 
@@ -20,7 +20,7 @@ A common solution is to play [RuneScape on Steam](https://store.steampowered.com
 - Support for Alt1 or similar is untested and not guaranteed.
 - On computers not using NVIDIA+Wayland, Bolt should work out-of-the-box and run its internal installation of RuneScape, without any performance issues, and without needing to install or use Bottles or Flatseal. Simply install Bolt with Flatpak, and the game should run as expected.
 - This is intended for non-immutable Linux distributions. For immutable systems, additional work may be required to persist the changes to the system.
-- This has only been tested on my own computer (KDE Plasma, Arch Linux, NVIDIA RTX 5080, GPU driver `nvidia-open 595.58.03-2`). This may not work on your computer.
+- This has only been tested on my own computer (KDE Plasma, Arch Linux, NVIDIA RTX 5080, `nvidia-open` GPU driver). This may not work on your computer.
 - This is not the definitive way of getting the game to run on Linux, this is simply how I do it to make it run correctly on my computer.
 - I am not affiliated with Jagex or with Bolt.
 
