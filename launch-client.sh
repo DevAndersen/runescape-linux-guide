@@ -41,7 +41,7 @@ if [ "$BETA" = true ]; then
 else
     CONFIG_URI="rs-launch://www.runescape.com/jav_config.ws"
 fi
-CONFIG_URI
+
 # Launches the game client.
 # - Run a process on the host.
 # - Pass the Jagex authentication credential environment variables from Bolt (JX_DISPLAY_NAME is not necessary for authentication to work).
