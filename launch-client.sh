@@ -29,7 +29,7 @@ WINEPREFIX="$BOTTLES_DATA_DIRECTORY/bottles/$BOTTLE_NAME"
 RUNNER_NAME=$(sed -n 's/^Runner: //p' "$WINEPREFIX/bottle.yml")
 
 # The Wine executable for the specified runner.
-WINE="$BOTTLES_DATA_DIRECTORY/runners/$RUNNER_NAME/bin/wine64"
+WINE="$HOST_HOME/.local/share/Steam/compatibilitytools.d/$RUNNER_NAME/files/bin/wine64"
 
 # The RuneScape game client.
 # Note: This assumes you did not change anything when installing "RuneScape-Setup.exe" with Bottles.

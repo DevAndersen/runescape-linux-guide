@@ -72,7 +72,7 @@ Bolt will normally handle this on its own, however it will use the Linux-native 
 - Create a new bottle ("+" button in the top-left corner)
     - Name: "RuneScape" (note: this is case sensitive)
     - Select "Gaming"
-    - Make sure the runner set to "soda" (if multiple versions are available, choose the latest)
+    - Make sure that the runner is set to UMU-Proton (if multiple versions are available, choose the latest)
 
 ![Bottles, creating a new bottle](assets/bottles-new-bottle.png)
 
@@ -184,14 +184,14 @@ To resolve this issue, change Bolt's launch command as specified in the installa
 
 This is usually related to Wine not being optimized/configured correctly for the game.
 
-Verify that you are using Bottles' version of Wine (Soda), and not regular Wine.
+Verify that you are using Umu, and not regular Wine.
 
 - Launch Bottles
 - Click the "RuneScape" bottle
 - Under "Options", click on "Settings"
-- Under "Components", make sure the "Runner" is set to `soda-9.0.1` (or similar), and not `sys-wine-11.0` (or similar). Soda is the version of Wine that Bottles comes with, which is better for running RuneScape than regular Wine.
+- Under "Components", make sure the "Runner" is set to `UMU-Proton-9.0-4e` (or similar), and not `sys-wine-11.0` (or similar). Umu is the version of Proton that Bottles can utilize, which is better for running RuneScape than Proton without the need for Steam.
 
-![Bottles settings page, showing "Soda" as the selected Runner](assets/bottles-settings-soda.png)
+![Bottles settings page, showing "Umu" as the selected Runner](assets/bottles-settings-umu.png)
 
 ### The game does not launch when clicking "Play" in Bolt
 
