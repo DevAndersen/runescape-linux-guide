@@ -12,6 +12,8 @@ Bolt works very well, however it uses the Linux-native game client which default
 
 A common solution is to play [RuneScape on Steam](https://store.steampowered.com/app/1343400/RuneScape/), using [Proton](https://en.wikipedia.org/wiki/Proton_(software)) to run the game. This solution works, but not everyone wishes to connect their Jagex account to a Steam account, and playing on multiple characters at the same time isn't trivial when playing through Steam. For these reasons, this guide will not make use of Steam.
 
+Another third-party option for Linux and SteamOS is [PatchCraft Launcher](https://github.com/cook0001/Patchcraft-Launcher) ([website](https://launcher.patchcraft.dev/)), which is free proprietary software packaged for Ubuntu/Debian (PPA and `.deb`), Fedora/openSUSE (RPM), Arch (Pacman), Flatpak, Snap, and AppImage. Like Bolt, it runs Jagex's Linux-native RuneScape 3 client (alongside Old School RuneScape and Dragonwilds) with isolated OpenSSL 1.1 compatibility libraries, XWayland/GPU workaround options, and built-in diagnostics. Because this guide focuses on running the Windows client through Bottles on NVIDIA+Wayland systems, the walkthrough below uses Bolt.
+
 ## Remarks
 
 - **May not be entirely safe for hardcore ironmen.** There exists an issue where the game client may very rarely lose connection to the server and be unable to reconnect, necessitating the client be closed and relaunched. This leaves the player character unresponsive, and if in a dangerous in-game situation, can result in death with no possibility for the player to intervene. The cause of this issue is currently unknown, though it happens fairly infrequently.
