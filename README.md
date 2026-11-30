@@ -133,8 +133,9 @@ The script is quite short, and as always, it is encouraged to read and understan
 - Select "RS3"
 - Change the launch command to the following: `/bin/sh /home/USERNAME/Games/RuneScape/Linux/launch-client.sh`
     - Note: Make sure to change "USERNAME" to the username of your user on your Linux installation
+        - This must be the fully qualified path. Bolt does not support `$HOME` or `~` as substitutes for the user's home directory
         - If you're not sure what your username is, launch a terminal window and run the command `whoami`
-    - Note: This input field is fairly small, use the arrow keys to verify that this is the full text of the
+    - Note: This input field is fairly small, use the arrow keys to verify that this is the full text of the input field
 - If you changed where `launch-client.sh` is located, make sure to change this accordingly
 - Close the configuration menu
 
@@ -152,6 +153,57 @@ Example of the developer console with GPU rendering, running the Windows-native 
 ![RuneScape's developer console, showing the GPU being correctly detected, and running the Windows-native game client](assets/runescape-devconsole-correct.png)
 
 - Note: If you wish to check your FPS using the `displayfps` command, make sure to fully log in. The lobby limits your FPS to 60. You might also need to change your "Foreground FPS" and "Background FPS" in the in-game graphics settings menu.
+
+## Alternative installation (without Bottles, optionally without Flatpak)
+
+While using Flatpak and Bottles makes the process of installing the Bolt launcher and the RuneScape game client easier, they are is not strictly necessary.
+
+An alternative approach is to manually install the game client into a Wine prefix that you manually set up. If you also choose to install the Bolt Launcher without Flatpak (i.e. as a regular system package, such as the [`bolt-launcher`](https://aur.archlinux.org/packages/bolt-launcher) AUR package), this also removes the need for Flatpak and Flatseal. This approach might therefore be desireable if you wish to avoid Flatpak entirely.
+
+This approach is also a bit more technical, as you will have to do more manual work, some of which will depend on your particular Linux distro. The steps are therefore more brief compared to the Bottles-based guide above. Make sure to also read the Bottles installation guide, as it goes into more details that might still be relevant.
+
+### Installing Bolt and RuneScape
+
+- Install Bolt, either with Flatpak or as a system package
+- Download the RuneScape game client ([see above](#Downloading-the-RuneScape-installer))
+- Install `RuneScape-Setup.exe` into your desired Wine prefix
+  - `WINEPREFIX=path/to/wine/prefix wine path/to/RuneScape-Setup.exe`
+  - Note: `path/to/wine/prefix` will depend on where you set it up
+
+### Setting up the helper script
+
+- Download the [`launch-client-without-bottles.sh`](launch-client-without-bottles.sh) script from this repository
+- Save it to `$HOME/Games/RuneScape/Linux/`
+    - Make sure to create the necessary directories
+    - Note: `$HOME` is meant to be substituted for your Linux home directory, typically `/home/USERNAME`
+    - Note: The save path is just a recommendation, but it is what this guide will assume.
+- Note: If you're not sure if you did this correctly, launch a terminal and run the following script to validate that the script exists in the expected location:
+
+```sh
+[ -f "$HOME/Games/RuneScape/Linux/launch-client-without-bottles.sh" ] && echo "Script found" || echo "Script not found"
+```
+
+- If necessary, open the helper script in a text editor of your choosing, and make any modifications you might wish to make.
+  - Change the value of `WINEPREFIX` if you wish to use a prefix located elsewhere.
+  - Change the value of `WINE` if you wish to use a different Wine executable.
+
+### Configuring Bolt
+
+- Launch Bolt
+- Sign into your Jagex account
+    - Click "Login" in the top-right corner of the window, this will open a new window for authentication
+        - This is the same login screen you see when you sign into your Jagex account on the Jagex Launcher
+- Your account name will be visible in the top-right corner of the window
+- Make sure "RS3" is selected from the top bar
+- Click the settings button (round button with a cog icon)
+- Select "RS3"
+- Change the launch command to the following: `/bin/sh /home/USERNAME/Games/RuneScape/Linux/launch-client-without-bottles.sh`
+    - Note: Make sure to change "USERNAME" to the username of your user on your Linux installation
+        - This must be the fully qualified path. Bolt does not support `$HOME` or `~` as substitutes for the user's home directory
+        - If you're not sure what your username is, launch a terminal window and run the command `whoami`
+    - Note: This input field is fairly small, use the arrow keys to verify that this is the full text of the input field
+- If you changed where `launch-client.sh` is located, make sure to change this accordingly
+- Close the configuration menu
 
 ## Beta servers
 
